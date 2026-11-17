@@ -265,6 +265,11 @@ def item_data(numbers: Numbers) -> None:
     S = [src(data, "rows")]
     numbers.add("DATA.n_pairs.parquet_all", n_all, item="census_data", unit="parton-jet pairs", sources=S,
                 note="matched parton-jet pairs in the parquet (parton pT 10-8000 GeV, before the evaluation window)")
+    pt_lo, pt_hi = lf.select(pl.col("parton_pt").min().alias("lo"), pl.col("parton_pt").max().alias("hi")).collect().row(0)
+    numbers.add("DATA.parton_pt.parquet_min", float(pt_lo), item="census_data", unit="GeV", sources=[src(data, "parton_pt")],
+                note="smallest matched parton pT in the parquet, before the evaluation window")
+    numbers.add("DATA.parton_pt.parquet_max", float(pt_hi), item="census_data", unit="GeV", sources=[src(data, "parton_pt")],
+                note="largest matched parton pT in the parquet, before the evaluation window")
     numbers.add("DATA.n_pairs.pt_window", n_window, item="census_data", unit="parton-jet pairs", sources=S,
                 note=f"parton pT in [{PT_MIN:g}, {PT_MAX:g}) GeV")
     numbers.add("DATA.n_pairs.used", n_used, item="census_data", unit="parton-jet pairs", sources=S,

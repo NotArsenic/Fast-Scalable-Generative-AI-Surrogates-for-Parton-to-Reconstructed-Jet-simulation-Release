@@ -356,6 +356,9 @@ def figA4_beta_scan() -> None:
 
 
 def item_figures(numbers: Numbers) -> None:
+    from .common import catalogue
+
+    catalogue()  # registers the conditional-OT display names (compare_variants.coupling_label) before any label is drawn
     fig1_skill_retained()
     fig1_skill_retained("delta_eta", "delta_phi", "A5_skill_retained_eta_phi")
     fig2_closure()

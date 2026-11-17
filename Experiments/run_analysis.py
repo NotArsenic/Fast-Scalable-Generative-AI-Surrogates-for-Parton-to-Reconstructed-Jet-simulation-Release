@@ -21,7 +21,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from analysis import baselines, cell_calibration, census, curves, derived, extra_figures, extrapolation, figures, floors, focus_figures, focus_more, physics_figures, physics_samples, gpu, oversampling, physics, reports, sample_floors, samples, solver, swiglu, tables, timing, zcheck, zeval  # noqa: E402
+from analysis import baselines, cell_calibration, census, curves, derived, extra_figures, extrapolation, figures, floors, focus_figures, focus_more, physics_figures, physics_samples, gpu, main_tables, oversampling, physics, reports, sample_floors, samples, solver, swiglu, tables, timing, zcheck, zeval  # noqa: E402
 from analysis.common import Numbers  # noqa: E402
 
 ITEMS = {  # in dependency order: --all runs them top to bottom
@@ -63,6 +63,7 @@ ITEMS = {  # in dependency order: --all runs them top to bottom
     "timing": timing.item_timing,
     "report_tables": reports.item_report_tables,
     "derived": derived.item_derived,
+    "main_tables": main_tables.item_main_tables,
     # figures (stored JSON only)
     "physics_figures": physics_figures.item_physics_figures,
     "focus_figures": focus_figures.item_focus_figures,

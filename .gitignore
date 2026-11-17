@@ -19,3 +19,6 @@ last.pt
 __pycache__/
 *.py[cod]
 .pytest_cache/
+
+# test scratch
+/.pytest_root_*/
