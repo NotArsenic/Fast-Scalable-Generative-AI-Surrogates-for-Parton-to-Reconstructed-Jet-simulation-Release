@@ -66,7 +66,21 @@ artifacts/Results/analysis/figures/   figures of the analysis (Experiments/run_a
 
 The `baseline` runs are the MDN and the CFM with a plain MLP. `coupling` and `coupling_cot` hold the CFM couplings and `backbone` the other backbones of both models. `swiglu_w360` is the CFM SwiGLU without normalization, which does not train. Every checkpoint is the epoch with the lowest validation loss. The optimizer state was removed to keep the files small, so the sha256 of a checkpoint is not the `checkpoint_sha256` recorded in its `metrics.json`.
 
-To run the code on these outputs, set `ARTIFACT_ROOT=artifacts`. For example, `ARTIFACT_ROOT=artifacts python Experiments/compare_variants.py` rebuilds the comparison tables. The analysis steps that need evaluation samples first redraw them from the checkpoints and the dataset with `python Experiments/run_analysis.py --item eval_samples`, which needs a GPU.
+To run the code on these outputs, set `ARTIFACT_ROOT=artifacts`. For example, `ARTIFACT_ROOT=artifacts python Experiments/compare_variants.py` rebuilds the comparison tables.
+
+## Evaluation samples
+
+The analysis steps that work on samples read `eval_samples.npz` and `eval_samples.json` from each run folder. These files take 2.4 GB, so they are attached to the [v1.0 release](https://github.com/NotArsenic/Fast-Scalable-Generative-AI-Surrogates-for-Parton-to-Reconstructed-Jet-simulation-Release/releases/tag/v1.0) instead of the repository, as six archives, one per model and study. For each run they hold one sample per test jet and the 50 samples per jet on the first 50,000 test jets that the CRPS is computed from. Download the archives and `eval_samples.sha256` into the repository root and unpack them there:
+
+```bash
+gh release download v1.0 -R NotArsenic/Fast-Scalable-Generative-AI-Surrogates-for-Parton-to-Reconstructed-Jet-simulation-Release
+sha256sum -c eval_samples.sha256
+for f in eval_samples_*.tar.gz; do tar -xzf "$f"; done
+```
+
+The files then sit next to the checkpoints under `artifacts/`. 44 of the 48 runs have samples. The three CFM SwiGLU runs without normalization did not train, and seed 3 of the CFM SwiGLU with LayerNorm has no sample file, so the sample-based results for that model use seeds 1 and 2.
+
+Each sample file records the hash of the original checkpoint, before the optimizer state was removed. For this reason `--item eval_samples`, and with it `--all`, treats the downloaded files as out of date and draws them again on the GPU. To work from the downloaded samples, run the other analysis steps by name with `--item`, which can be given more than once. `--list` prints the steps in order.
 
 ## Tests
 

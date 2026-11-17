@@ -15,6 +15,11 @@ last.pt
 *.npz
 *.npy
 
+# evaluation samples from the v1.0 release
+eval_samples.json
+/eval_samples_*.tar.gz
+/eval_samples.sha256
+
 # python
 __pycache__/
 *.py[cod]
