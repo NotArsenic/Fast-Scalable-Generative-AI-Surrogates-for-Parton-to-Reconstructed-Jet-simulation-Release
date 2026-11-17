@@ -1,0 +1,33 @@
+{
+  "checkpoint": "Surrogates/Output/MDN/Experiments/baseline/seed_1_b16384/best_model.pt",
+  "checkpoint_sha256": "4a3f3fbfd2140096",
+  "seed": 1,
+  "n_events": 20000,
+  "n_samples": 20,
+  "metrics": {
+    "hdr_coverage_5": 0.05085,
+    "hdr_coverage_10": 0.10325,
+    "hdr_coverage_15": 0.15445,
+    "hdr_coverage_20": 0.20655,
+    "hdr_coverage_25": 0.2574,
+    "hdr_coverage_30": 0.30815,
+    "hdr_coverage_35": 0.35845,
+    "hdr_coverage_40": 0.4091,
+    "hdr_coverage_45": 0.4616,
+    "hdr_coverage_50": 0.5111,
+    "hdr_coverage_55": 0.5592,
+    "hdr_coverage_60": 0.60475,
+    "hdr_coverage_65": 0.6536,
+    "hdr_coverage_70": 0.7015,
+    "hdr_coverage_75": 0.74635,
+    "hdr_coverage_80": 0.7958,
+    "hdr_coverage_85": 0.8458,
+    "hdr_coverage_90": 0.8984,
+    "hdr_coverage_95": 0.94695,
+    "hdr_rank_ks": 0.012144118435377271,
+    "hdr_rank_ks_pval": 0.005438448100606419,
+    "hdr_max_deviation": 0.011600000000000055,
+    "hdr_n_events": 20000,
+    "hdr_n_samples": 20
+  }
+}

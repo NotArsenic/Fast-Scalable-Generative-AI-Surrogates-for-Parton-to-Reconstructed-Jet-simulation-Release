@@ -1,0 +1,381 @@
+{
+  "generated_by": "Experiments/time_sampling.py",
+  "seed": 1,
+  "conditioners": "Results/timing/test_conditioners_seed1.npy",
+  "cfm_steps": [
+    5,
+    10,
+    25,
+    50,
+    100
+  ],
+  "backbone_steps": [
+    10,
+    100
+  ],
+  "backbone_batch": 4096,
+  "other_gpu_processes_at_start": 0,
+  "fm": {
+    "model": "fm",
+    "checkpoint": "Surrogates/Output/CFM/Experiments/baseline/seed_1_b16384/best_model.pt",
+    "checkpoint_sha256": "a2878e7370ab31d3",
+    "gpu": "NVIDIA GeForce RTX 5060 Ti",
+    "cpu_threads": 8,
+    "rows": [
+      {
+        "device": "cuda",
+        "batch": 1024,
+        "n_steps": 5,
+        "us_per_sample": 3.4269575195366997
+      },
+      {
+        "device": "cuda",
+        "batch": 1024,
+        "n_steps": 10,
+        "us_per_sample": 6.873412109698052
+      },
+      {
+        "device": "cuda",
+        "batch": 1024,
+        "n_steps": 25,
+        "us_per_sample": 17.269662109242745
+      },
+      {
+        "device": "cuda",
+        "batch": 1024,
+        "n_steps": 50,
+        "us_per_sample": 34.67625146580389
+      },
+      {
+        "device": "cuda",
+        "batch": 1024,
+        "n_steps": 100,
+        "us_per_sample": 69.32826123051683
+      },
+      {
+        "device": "cuda",
+        "batch": 4096,
+        "n_steps": 5,
+        "us_per_sample": 3.103663085868291
+      },
+      {
+        "device": "cuda",
+        "batch": 4096,
+        "n_steps": 10,
+        "us_per_sample": 6.20452673327776
+      },
+      {
+        "device": "cuda",
+        "batch": 4096,
+        "n_steps": 25,
+        "us_per_sample": 15.52207360844271
+      },
+      {
+        "device": "cuda",
+        "batch": 4096,
+        "n_steps": 50,
+        "us_per_sample": 31.138754272630464
+      },
+      {
+        "device": "cuda",
+        "batch": 4096,
+        "n_steps": 100,
+        "us_per_sample": 62.39958666998113
+      },
+      {
+        "device": "cuda",
+        "batch": 16384,
+        "n_steps": 5,
+        "us_per_sample": 3.3028062743634123
+      },
+      {
+        "device": "cuda",
+        "batch": 16384,
+        "n_steps": 10,
+        "us_per_sample": 6.601795959459977
+      },
+      {
+        "device": "cuda",
+        "batch": 16384,
+        "n_steps": 25,
+        "us_per_sample": 16.51005224601043
+      },
+      {
+        "device": "cuda",
+        "batch": 16384,
+        "n_steps": 50,
+        "us_per_sample": 33.06107495115729
+      },
+      {
+        "device": "cuda",
+        "batch": 16384,
+        "n_steps": 100,
+        "us_per_sample": 66.35047290043383
+      },
+      {
+        "device": "cuda",
+        "batch": 65536,
+        "n_steps": 5,
+        "us_per_sample": 3.442320014951372
+      },
+      {
+        "device": "cuda",
+        "batch": 65536,
+        "n_steps": 10,
+        "us_per_sample": 6.877726272586093
+      },
+      {
+        "device": "cuda",
+        "batch": 65536,
+        "n_steps": 25,
+        "us_per_sample": 17.226416130056155
+      },
+      {
+        "device": "cuda",
+        "batch": 65536,
+        "n_steps": 50,
+        "us_per_sample": 34.463448081958894
+      },
+      {
+        "device": "cuda",
+        "batch": 65536,
+        "n_steps": 100,
+        "us_per_sample": 69.4458335495085
+      },
+      {
+        "device": "cpu",
+        "batch": 4096,
+        "n_steps": 5,
+        "us_per_sample": 45.31404833985064
+      },
+      {
+        "device": "cpu",
+        "batch": 4096,
+        "n_steps": 10,
+        "us_per_sample": 92.21827099592517
+      },
+      {
+        "device": "cpu",
+        "batch": 4096,
+        "n_steps": 25,
+        "us_per_sample": 239.49961987312918
+      },
+      {
+        "device": "cpu",
+        "batch": 4096,
+        "n_steps": 50,
+        "us_per_sample": 565.0682143554242
+      },
+      {
+        "device": "cpu",
+        "batch": 4096,
+        "n_steps": 100,
+        "us_per_sample": 1161.2363588868745
+      }
+    ]
+  },
+  "mdn": {
+    "model": "mdn",
+    "checkpoint": "Surrogates/Output/MDN/Experiments/baseline/seed_1_b16384/best_model.pt",
+    "checkpoint_sha256": "4a3f3fbfd2140096",
+    "gpu": "NVIDIA GeForce RTX 5060 Ti",
+    "cpu_threads": 8,
+    "rows": [
+      {
+        "device": "cuda",
+        "batch": 1024,
+        "us_per_sample": 0.5613823237382576
+      },
+      {
+        "device": "cuda",
+        "batch": 4096,
+        "us_per_sample": 0.43684228523410695
+      },
+      {
+        "device": "cuda",
+        "batch": 16384,
+        "us_per_sample": 0.4415711974958825
+      },
+      {
+        "device": "cuda",
+        "batch": 65536,
+        "us_per_sample": 0.474807472228278
+      },
+      {
+        "device": "cpu",
+        "batch": 4096,
+        "us_per_sample": 5.400370849617531
+      }
+    ]
+  },
+  "backbones": [
+    {
+      "family": "fm",
+      "label": "AdaLN-Zero + SwiGLU + bypass",
+      "display": "AdaLN-Zero + SwiGLU + bypass",
+      "config": "Experiments/configs/backbone/fm_parton2reco_adaln_swiglu_bypass_w154.json",
+      "config_hash": "671c8ce8d7b9b7c9",
+      "model": "fm",
+      "checkpoint": "Surrogates/Output/CFM/Experiments/backbone/seed_1_adaln_swiglu_bypass_w154/best_model.pt",
+      "checkpoint_sha256": "e93eea16124caefe",
+      "gpu": "NVIDIA GeForce RTX 5060 Ti",
+      "cpu_threads": 8,
+      "rows": [
+        {
+          "device": "cuda",
+          "batch": 4096,
+          "n_steps": 10,
+          "us_per_sample": 11.3168981934475
+        },
+        {
+          "device": "cuda",
+          "batch": 4096,
+          "n_steps": 100,
+          "us_per_sample": 114.2256317137047
+        }
+      ]
+    },
+    {
+      "family": "fm",
+      "label": "AdaLN-Zero + SwiGLU",
+      "display": "AdaLN-Zero + SwiGLU",
+      "config": "Experiments/configs/backbone/fm_parton2reco_adaln_swiglu_w154.json",
+      "config_hash": "6db55ad493f33719",
+      "model": "fm",
+      "checkpoint": "Surrogates/Output/CFM/Experiments/backbone/seed_1_adaln_swiglu_w154/best_model.pt",
+      "checkpoint_sha256": "f0e382aed91fdfa4",
+      "gpu": "NVIDIA GeForce RTX 5060 Ti",
+      "cpu_threads": 8,
+      "rows": [
+        {
+          "device": "cuda",
+          "batch": 4096,
+          "n_steps": 10,
+          "us_per_sample": 10.848380493033716
+        },
+        {
+          "device": "cuda",
+          "batch": 4096,
+          "n_steps": 100,
+          "us_per_sample": 109.38018103012759
+        }
+      ]
+    },
+    {
+      "family": "fm",
+      "label": "AdaLN-Zero",
+      "display": "AdaLN-Zero",
+      "config": "Experiments/configs/backbone/fm_parton2reco_adaln_w176.json",
+      "config_hash": "7b1ff75a4a50a7cb",
+      "model": "fm",
+      "checkpoint": "Surrogates/Output/CFM/Experiments/backbone/seed_1_adaln_w176/best_model.pt",
+      "checkpoint_sha256": "9dbf4838c836cf80",
+      "gpu": "NVIDIA GeForce RTX 5060 Ti",
+      "cpu_threads": 8,
+      "rows": [
+        {
+          "device": "cuda",
+          "batch": 4096,
+          "n_steps": 10,
+          "us_per_sample": 8.599894653071871
+        },
+        {
+          "device": "cuda",
+          "batch": 4096,
+          "n_steps": 100,
+          "us_per_sample": 86.37632971186804
+        }
+      ]
+    },
+    {
+      "family": "fm",
+      "label": "squeeze-expand",
+      "display": "squeeze\u2013expand",
+      "config": "Experiments/configs/backbone/fm_parton2reco_squeeze_w168.json",
+      "config_hash": "c275227febb6238a",
+      "model": "fm",
+      "checkpoint": "Surrogates/Output/CFM/Experiments/backbone/seed_1_squeeze_w168/best_model.pt",
+      "checkpoint_sha256": "5909d756069f1c4e",
+      "gpu": "NVIDIA GeForce RTX 5060 Ti",
+      "cpu_threads": 8,
+      "rows": [
+        {
+          "device": "cuda",
+          "batch": 4096,
+          "n_steps": 10,
+          "us_per_sample": 9.728536987552161
+        },
+        {
+          "device": "cuda",
+          "batch": 4096,
+          "n_steps": 100,
+          "us_per_sample": 97.71557482896043
+        }
+      ]
+    },
+    {
+      "family": "fm",
+      "label": "SwiGLU + LN",
+      "display": "SwiGLU + LN",
+      "config": "Experiments/configs/backbone/fm_parton2reco_swiglu_ln_w360.json",
+      "config_hash": "c481811e0ff30e23",
+      "model": "fm",
+      "checkpoint": "Surrogates/Output/CFM/Experiments/backbone/seed_1_swiglu_ln_w360/best_model.pt",
+      "checkpoint_sha256": "4d97a4c738944045",
+      "gpu": "NVIDIA GeForce RTX 5060 Ti",
+      "cpu_threads": 8,
+      "rows": [
+        {
+          "device": "cuda",
+          "batch": 4096,
+          "n_steps": 10,
+          "us_per_sample": 7.597202636544509
+        },
+        {
+          "device": "cuda",
+          "batch": 4096,
+          "n_steps": 100,
+          "us_per_sample": 76.46698498531279
+        }
+      ]
+    },
+    {
+      "family": "mdn",
+      "label": "squeeze-expand",
+      "display": "squeeze\u2013expand",
+      "config": "Experiments/configs/backbone/mdn_parton2reco_squeeze_w216.json",
+      "config_hash": "4b5974aff2427e5a",
+      "model": "mdn",
+      "checkpoint": "Surrogates/Output/MDN/Experiments/backbone/seed_1_squeeze_w216/best_model.pt",
+      "checkpoint_sha256": "d50d66c5b61d3642",
+      "gpu": "NVIDIA GeForce RTX 5060 Ti",
+      "cpu_threads": 8,
+      "rows": [
+        {
+          "device": "cuda",
+          "batch": 4096,
+          "us_per_sample": 0.6314250489136697
+        }
+      ]
+    },
+    {
+      "family": "mdn",
+      "label": "SwiGLU",
+      "display": "SwiGLU",
+      "config": "Experiments/configs/backbone/mdn_parton2reco_swiglu_w392.json",
+      "config_hash": "abde44685dfd8c20",
+      "model": "mdn",
+      "checkpoint": "Surrogates/Output/MDN/Experiments/backbone/seed_1_swiglu_w392/best_model.pt",
+      "checkpoint_sha256": "abb4f7b31b1c856d",
+      "gpu": "NVIDIA GeForce RTX 5060 Ti",
+      "cpu_threads": 8,
+      "rows": [
+        {
+          "device": "cuda",
+          "batch": 4096,
+          "us_per_sample": 0.5325404053291294
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "model": "fm",
+  "stage": "parton2reco",
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "conditioner_blocks": [
+    "kinematics",
+    "pileup",
+    "flavour",
+    "fourier_phi"
+  ],
+  "solver": "midpoint",
+  "n_steps": 100,
+  "n_hdr_events": 20000,
+  "n_hdr_samples": 20,
+  "n_hdr_steps": 50,
+  "val_crps_steps": 20,
+  "batch_size": 16384,
+  "lr": 0.0006,
+  "coupling": "conditional_ot",
+  "ot_solver": "exact",
+  "ot_batch_size": 256,
+  "ot_beta": 5,
+  "save_root": "coupling_cot",
+  "run_tag": "cot_b5_exact256"
+}

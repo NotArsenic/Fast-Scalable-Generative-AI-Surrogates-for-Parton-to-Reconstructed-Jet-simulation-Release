@@ -1,0 +1,21 @@
+# datasets and raw inputs
+*.parquet
+*.root
+Data/Root_files/*/
+Data/dataset/_shards*/
+
+# outputs of new runs (the released runs are under artifacts/)
+/Surrogates/Output/
+/Results/
+/logs/
+/Smoke/
+wandb/
+**/dump/
+last.pt
+*.npz
+*.npy
+
+# python
+__pycache__/
+*.py[cod]
+.pytest_cache/

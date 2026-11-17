@@ -1,0 +1,80 @@
+{
+  "rule": "smallest beta whose seed-1 validation CRPS/floor (pT and mass) is at most 0.002 above independent coupling; else the largest beta",
+  "val_crps": "mean of the last 10 epochs of losses.json val_crps_history",
+  "seed": 1,
+  "floor": {
+    "log_pT_resp": 0.11620972170664887,
+    "log_mass_frac": 0.22663904273827315
+  },
+  "independent": {
+    "config": "Experiments/configs/baseline/fm_parton2reco_b16384.json",
+    "val_crps_ratio": {
+      "log_pT_resp": 0.9654093511936697,
+      "log_mass_frac": 0.7129284520938963
+    }
+  },
+  "sweep": [
+    {
+      "config": "Experiments/configs/coupling_cot/fm_parton2reco_cot_b0p6_exact256.json",
+      "run_dir": "Surrogates/Output/CFM/Experiments/coupling_cot/seed_1_cot_b0p6_exact256",
+      "ot_beta": 0.6,
+      "val_crps_ratio": {
+        "log_pT_resp": 0.9781767592251455,
+        "log_mass_frac": 0.7905439465832628
+      },
+      "delta_vs_independent": {
+        "log_pT_resp": 0.012767408031475802,
+        "log_mass_frac": 0.07761549448936644
+      },
+      "qualifies": false,
+      "repaired_frac_last": 0.9043054780505952
+    },
+    {
+      "config": "Experiments/configs/coupling_cot/fm_parton2reco_cot_b5_exact256.json",
+      "run_dir": "Surrogates/Output/CFM/Experiments/coupling_cot/seed_1_cot_b5_exact256",
+      "ot_beta": 5.0,
+      "val_crps_ratio": {
+        "log_pT_resp": 0.965548921085284,
+        "log_mass_frac": 0.7137970328844184
+      },
+      "delta_vs_independent": {
+        "log_pT_resp": 0.00013956989161434397,
+        "log_mass_frac": 0.0008685807905220999
+      },
+      "qualifies": true,
+      "repaired_frac_last": 0.5129940941220238
+    },
+    {
+      "config": "Experiments/configs/coupling_cot/fm_parton2reco_cot_b20_exact256.json",
+      "run_dir": "Surrogates/Output/CFM/Experiments/coupling_cot/seed_1_cot_b20_exact256",
+      "ot_beta": 20.0,
+      "val_crps_ratio": {
+        "log_pT_resp": 0.9654417774325021,
+        "log_mass_frac": 0.7129415532752987
+      },
+      "delta_vs_independent": {
+        "log_pT_resp": 3.2426238832483634e-05,
+        "log_mass_frac": 1.3101181402408457e-05
+      },
+      "qualifies": true,
+      "repaired_frac_last": 0.19133428664434524
+    },
+    {
+      "config": "Experiments/configs/coupling_cot/fm_parton2reco_cot_b65_exact256.json",
+      "run_dir": "Surrogates/Output/CFM/Experiments/coupling_cot/seed_1_cot_b65_exact256",
+      "ot_beta": 65.0,
+      "val_crps_ratio": {
+        "log_pT_resp": 0.9654625248436267,
+        "log_mass_frac": 0.7129126290829547
+      },
+      "delta_vs_independent": {
+        "log_pT_resp": 5.3173649957050095e-05,
+        "log_mass_frac": -1.5823010941606874e-05
+      },
+      "qualifies": true,
+      "repaired_frac_last": 0.05007138206845238
+    }
+  ],
+  "chosen": "Experiments/configs/coupling_cot/fm_parton2reco_cot_b5_exact256.json",
+  "any_qualified": true
+}
